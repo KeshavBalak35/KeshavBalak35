@@ -9,4 +9,3 @@ UT Austin — B.S. Computer Science, Turing Scholars Honors · Robotics Minor, T
 
 **Impact** — Founder, Binary Tree, a 501(c)(3) nonprofit teaching CS to 5,000+ students across 8+ countries.
 
-Website: https://keshav-website-sigma.vercel.app/ · LinkedIn: https://linkedin.com/in/keshav-b-3958b72bb
